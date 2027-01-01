@@ -1,5 +1,6 @@
 import cpks from "../../public/images/portofolio/website/cpks.webp";
 import siesta from "../../public/images/portofolio/website/siesta.webp";
+import lanterne from "../../public/images/portofolio/website/derniere-lanterne.webp";
 import excellium from "../../public/images/portofolio/website/excellium-nutrition.webp";
 import cityweed from "../../public/images/portofolio/website/cityweed-cbd.webp";
 import impact from "../../public/images/portofolio/website/impact-cbd-shop.webp";
@@ -34,6 +35,19 @@ export const projects = [
     color: "#1b2c4d",
     site: "https://apps.shopify.com/siesta-vacation-mode",
     siteLabel: "Voir l'application",
+  },
+  {
+    id: "lanterne",
+    name: "La Dernière Lanterne",
+    type: "Jeu d'aventure 2D",
+    tools: "Godot",
+    description:
+      "Les lanternes d'un village s'éteignent, et un apprenti part chercher la flamme d'origine. Donjons, boss, quêtes, pêche et cycle jour / nuit. À jouer sur ordinateur. Graphismes : pack Cute Fantasy de Kenmi.",
+    image: lanterne,
+    background: "#1a1826",
+    color: "#ffdd75",
+    site: "https://garefunkle.itch.io/la-derniere-lanterne",
+    siteLabel: "Jouer sur itch.io",
   },
   {
     id: "excellium",

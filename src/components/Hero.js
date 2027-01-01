@@ -8,7 +8,7 @@ const Hero = () => (
       </h1>
       <p className='max-w-[36ch] text-[19px]'>
         Chez Apimo, je développe des sites pour des agences immobilières. À
-        côté, je crée des sites et une application Shopify.
+        côté, je crée des sites, une application Shopify et un jeu.
       </p>
     </div>
     <ProjectWall />
