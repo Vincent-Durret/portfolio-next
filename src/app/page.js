@@ -1,40 +1,26 @@
-"use client";
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import Project from "@/components/Project";
+import OtherProjects from "@/components/OtherProjects";
+import About from "@/components/About";
+import Contact from "@/components/Contact";
+import { projects } from "@/data/projects";
 
-import React, { useState } from "react";
-import LoadingAnimation from "@/components/LoadingAnimation/LoadingAnimation";
-import Sections from "@/components/Sections/Sections";
-import { motion } from "framer-motion";
-
-const boxVariants = {
-  hidden: {
-    opacity: 0.2,
-  },
-  visible: {
-    opacity: 1,
-    transition: {
-      duration: 1,
-      ease: "easeInOut",
-    },
-  },
-};
-
-const Home = () => {
-  const [isAnimationDone, setIsAnimationDone] = useState(false);
-  return (
-    <div>
-      {isAnimationDone ? (
-        <motion.div
-          variants={boxVariants}
-          initial={"hidden"}
-          animate={"visible"}
-        >
-          <Sections />
-        </motion.div>
-      ) : (
-        <LoadingAnimation onDone={() => setIsAnimationDone(true)} />
-      )}
-    </div>
-  );
-};
+const Home = () => (
+  <>
+    <Header />
+    <main>
+      <Hero />
+      <div id='projets'>
+        {projects.map((project) => (
+          <Project key={project.id} project={project} />
+        ))}
+      </div>
+      <OtherProjects />
+      <About />
+    </main>
+    <Contact />
+  </>
+);
 
 export default Home;

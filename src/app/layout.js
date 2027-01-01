@@ -1,10 +1,11 @@
 import "./globals.css";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/react";
-import { Trispace } from "next/font/google";
+import localFont from "next/font/local";
 
-const trispace = Trispace({
-  subsets: ["latin"],
+const hostGrotesk = localFont({
+  src: "./fonts/HostGrotesk.woff2",
+  weight: "300 800",
   display: "swap",
 });
 
@@ -37,7 +38,7 @@ export const metadata = {
 
 const RootLayout = ({ children }) => {
   return (
-    <html lang='fr' className={trispace.className}>
+    <html lang='fr' className={hostGrotesk.className}>
       <body>
         {children}
         <SpeedInsights />
