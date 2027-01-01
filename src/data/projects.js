@@ -119,16 +119,3 @@ export const projects = [
     code: "https://github.com/Vincent-Durret/work-traveler",
   },
 ];
-
-// Projets sans capture : boutique fermée, ou contribution à un site existant.
-export const otherProjects = [
-  {
-    name: "Cagette",
-    description: "Une boutique Shopify, aujourd'hui fermée.",
-  },
-  {
-    name: "Barely",
-    description:
-      "Mise en place du système de livraison. Le site lui-même n'est pas de moi.",
-  },
-];
