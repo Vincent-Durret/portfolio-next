@@ -22,7 +22,7 @@ const About = () => (
         gestion de stock. Chez Apimo, j&apos;ai d&apos;abord créé des sites pour
         des agences immobilières. Aujourd&apos;hui je travaille sur l&apos;outil
         qui permet de les créer. Toute son interface était en Symfony, et je
-        l&apos;ai passée en React.
+        l&apos;ai passée en React avec un collègue.
       </p>
       <dl className='mt-8 grid grid-cols-[110px_1fr] gap-x-5 gap-y-2.5'>
         {skills.map(({ category, items }) => (
