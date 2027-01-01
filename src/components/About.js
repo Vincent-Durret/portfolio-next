@@ -17,12 +17,15 @@ const About = () => (
       <h2 className='mb-5 text-[clamp(30px,3.6vw,50px)]'>
         J&apos;ai appris seul, puis j&apos;en ai fait mon métier
       </h2>
+      <p className='mb-4 max-w-[56ch]'>
+        J&apos;ai débuté avec des projets concrets : une application de stock
+        pour une entreprise de terrasses, puis des boutiques en ligne dont je
+        faisais tout, du design jusqu&apos;aux photos des produits.
+      </p>
       <p className='max-w-[56ch]'>
-        J&apos;ai commencé par des boutiques en ligne et une application de
-        gestion de stock. Chez Apimo, j&apos;ai d&apos;abord créé des sites pour
-        des agences immobilières. Aujourd&apos;hui je travaille sur l&apos;outil
-        qui permet de les créer. Toute son interface était en Symfony, et nous
-        l&apos;avons passée en React, en équipe.
+        Aujourd&apos;hui, je travaille sur le CMS d&apos;Apimo. Son interface
+        était entièrement en Symfony. En équipe, nous l&apos;avons passée en
+        React.
       </p>
       <dl className='mt-8 grid grid-cols-[110px_1fr] gap-x-5 gap-y-2.5'>
         {skills.map(({ category, items }) => (

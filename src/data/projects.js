@@ -15,7 +15,7 @@ export const projects = [
     type: "Site vitrine",
     tools: "Next.js, Sanity",
     description:
-      "Un cabinet de kinésithérapie et d'ostéopathie au Chesnay. Présentation des soins, du cabinet et de l'équipe, avec prise de rendez-vous.",
+      "Le site d'un cabinet de kinés et d'ostéopathes. On y découvre les soins, les lieux et l'équipe, et on peut prendre rendez-vous dès l'accueil.",
     image: cpks,
     background: "#d5e8f4",
     color: "#123f63",
@@ -27,7 +27,7 @@ export const projects = [
     type: "Application Shopify",
     tools: "publiée sur l'App Store Shopify",
     description:
-      "Le commerçant programme ses vacances : une bannière prévient les visiteurs, les fiches produits affichent la date d'expédition, et tout se désactive au retour.",
+      "Partir en vacances sans fermer sa boutique en ligne. Le commerçant choisit ses dates, Siesta prévient les visiteurs, affiche la date d'expédition et s'arrête toute seule au retour.",
     image: siesta,
     background: "#ffb27d",
     color: "#1b2c4d",
@@ -40,7 +40,7 @@ export const projects = [
     type: "Jeu d'aventure 2D",
     tools: "Godot",
     description:
-      "Les lanternes d'un village s'éteignent, et un apprenti part chercher la flamme d'origine. Donjons, boss, quêtes, pêche et cycle jour / nuit. À jouer sur ordinateur. Graphismes : pack Cute Fantasy de Kenmi.",
+      "Les lanternes du village de Komorebi s'éteignent une à une. À vous de les rallumer : trois donjons, des boss, des quêtes, et un peu de pêche pour souffler. À jouer sur ordinateur. Graphismes : Cute Fantasy, de Kenmi.",
     image: lanterne,
     background: "#1a1826",
     color: "#ffdd75",
@@ -53,7 +53,7 @@ export const projects = [
     type: "Boutique en ligne",
     tools: "WordPress, WooCommerce",
     description:
-      "Compléments alimentaires pour sportifs. Design complet du site, filtres de recherche, points de fidélité, suivi Mondial Relay et photos des produits.",
+      "Une boutique de compléments alimentaires construite de A à Z : le design, les filtres, les points de fidélité, le suivi Mondial Relay, et même le shooting photo des produits.",
     image: excellium,
     background: "#fbe9d0",
     color: "#2b1710",
@@ -64,7 +64,7 @@ export const projects = [
     type: "Boutique en ligne",
     tools: "WordPress, WooCommerce",
     description:
-      "Design libre de bout en bout, espace client, paiement simplifié, suivi des colis et shooting photo.",
+      "Le client m'a laissé carte blanche sur le design. J'ai aussi photographié les produits, simplifié le paiement et mis en place le suivi des colis.",
     image: cityweed,
     background: "#14090f",
     color: "#ff8cc0",
@@ -76,7 +76,7 @@ export const projects = [
     type: "Application interne",
     tools: "Vue.js, Firebase",
     description:
-      "Gestion de stock en temps réel, avec des accès différents pour le patron et les employés.",
+      "Le stock d'une entreprise de terrasses en bois, suivi en temps réel. Le patron et les employés ont chacun leurs accès.",
     image: utb,
     background: "#f5a524",
     color: "#1d1303",
@@ -87,7 +87,8 @@ export const projects = [
     name: "GIVI Agence Digitale",
     type: "Site vitrine",
     tools: "Next.js",
-    description: "Maquette dessinée par ma compagne, développement par moi.",
+    description:
+      "Un projet à deux : ma compagne a dessiné la maquette, je l'ai développée. C'est avec ce site que j'ai vraiment creusé Next.js.",
     image: givi,
     background: "#6b4f3f",
     color: "#fff3ea",

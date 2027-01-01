@@ -2,6 +2,7 @@ import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import Project from "@/components/Project";
 import About from "@/components/About";
+import Journey from "@/components/Journey";
 import Contact from "@/components/Contact";
 import { projects } from "@/data/projects";
 
@@ -16,6 +17,7 @@ const Home = () => (
         ))}
       </div>
       <About />
+      <Journey />
     </main>
     <Contact />
   </>
