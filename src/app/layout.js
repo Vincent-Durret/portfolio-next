@@ -2,6 +2,7 @@ import "./globals.css";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { Analytics } from "@vercel/analytics/react";
 import localFont from "next/font/local";
+import { siteUrl } from "@/data/site";
 
 const hostGrotesk = localFont({
   src: "./fonts/HostGrotesk.woff2",
@@ -9,31 +10,24 @@ const hostGrotesk = localFont({
   display: "swap",
 });
 
+const title = "Vincent Durret, développeur front-end";
+const description =
+  "Portfolio de Vincent Durret, développeur front-end : sites vitrines, boutiques en ligne et une application Shopify, avec Next.js, Sanity, Shopify et WordPress.";
+
 export const metadata = {
-  metadataBase: new URL("https://vincent-durret.vercel.app/"),
-  title: "Vincent Durret Portfolio",
-  description:
-    "Découvrez mes créations de sites web, vitrine et e-commerce, qui illustrent ma passion et mon expertise en développement web. Contactez-moi pour concrétiser votre projet en réalité.",
-  keywords: [
-    "portfolio",
-    "developpeur web",
-    "cv",
-    "freelance",
-    "vincent",
-    "durret",
-    "react",
-    "next.js",
-  ],
+  metadataBase: new URL(siteUrl),
+  title,
+  description,
+  alternates: { canonical: "/" },
   openGraph: {
-    title: "Vincent Durret Portfolio",
-    description:
-      "Découvrez mes créations de sites web, vitrine et e-commerce, qui illustrent ma passion et mon expertise en développement web. Contactez-moi pour concrétiser votre projet en réalité.",
-    url: "https://vincent-durret.vercel.app/",
-    siteName: "Vincent Durret Portfolio",
-    image: "./opengraph-image.png",
+    title,
+    description,
+    url: "/",
+    siteName: "Vincent Durret",
+    locale: "fr_FR",
+    type: "website",
   },
-  locale: "fr_FR",
-  type: "website",
+  twitter: { card: "summary_large_image" },
 };
 
 const RootLayout = ({ children }) => {
