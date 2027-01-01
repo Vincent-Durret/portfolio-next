@@ -12,7 +12,7 @@ const hostGrotesk = localFont({
 
 const title = "Vincent Durret, développeur front-end";
 const description =
-  "Portfolio de Vincent Durret, développeur front-end : sites vitrines, boutiques en ligne et une application Shopify, avec Next.js, Sanity, Shopify et WordPress.";
+  "Portfolio de Vincent Durret, développeur front-end : sites, boutiques en ligne, application Shopify et jeux, avec React, Next.js, Shopify et Godot.";
 
 export const metadata = {
   metadataBase: new URL(siteUrl),

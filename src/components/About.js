@@ -19,9 +19,11 @@ const About = () => (
       </h2>
       <p className='max-w-[56ch]'>
         J&apos;ai commencé par des boutiques en ligne et une application de
-        gestion de stock. Aujourd&apos;hui je développe des sites chez Apimo, et
-        je continue mes propres projets, comme l&apos;application Shopify
-        Siesta.
+        gestion de stock. Chez Apimo, j&apos;ai d&apos;abord créé des sites pour
+        des agences immobilières. Aujourd&apos;hui je travaille sur l&apos;outil
+        qui permet de les créer, surtout sur l&apos;interface, en React dans un
+        projet Symfony. À côté, je continue mes propres projets, comme
+        l&apos;application Shopify Siesta.
       </p>
       <dl className='mt-8 grid grid-cols-[110px_1fr] gap-x-5 gap-y-2.5'>
         {skills.map(({ category, items }) => (
