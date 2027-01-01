@@ -49,29 +49,20 @@
     background: theme("colors.ink");
   }
   .step::before {
-    top: 7px;
+    top: 9px;
     left: -6px;
     width: 14px;
     height: 14px;
     border-radius: 50%;
   }
   .step::after {
-    top: 0;
-    bottom: 0;
+    top: 16px;
+    bottom: -16px;
     width: 2px;
     transform-origin: top;
   }
-  @screen lg {
-    .step::before {
-      top: -6px;
-      left: 0;
-    }
-    .step::after {
-      bottom: auto;
-      width: 100%;
-      height: 2px;
-      transform-origin: left;
-    }
+  .step:last-child::after {
+    display: none;
   }
 
   /* Masque des titres : la marge interne évite de couper les jambages. */
@@ -94,24 +85,35 @@
   }
 
   /* Arrivée sur la page */
-  .intro .word {
-    animation: rise 1s var(--ease) calc(var(--i) * 90ms) backwards;
+  /* Le titre se dévoile sur place, de gauche à droite. La marge interne évite
+     que le masque coupe les jambages. */
+  .intro {
+    padding-bottom: 0.2em;
+    margin-bottom: -0.2em;
+    animation: unveil 1.3s ease-out backwards;
   }
   .intro-text {
-    animation: appear 0.9s var(--ease) 0.4s backwards;
+    animation: appear 0.9s ease-out 0.5s backwards;
   }
   .wall-column {
     animation: slide-up 1.4s var(--ease) calc(0.15s + var(--i) * 80ms) backwards;
   }
-  @keyframes rise {
+  @keyframes unveil {
+    from,
+    to {
+      mask-image: linear-gradient(90deg, #000 33.3%, transparent 66.6%);
+      mask-size: 300% 100%;
+    }
     from {
-      translate: 0 120%;
+      mask-position: 100% 0;
+    }
+    to {
+      mask-position: 0 0;
     }
   }
   @keyframes appear {
     from {
       opacity: 0;
-      translate: 0 24px;
     }
   }
   @keyframes slide-up {
@@ -131,8 +133,8 @@
     transition-delay: calc(var(--i, 0) * 80ms);
   }
   .is-waiting :is(.word, .enter, .enter-screen),
-  .is-waiting .step::before,
-  .is-waiting .step::after {
+  .step.is-waiting::before,
+  .step.is-waiting::after {
     transition: none;
   }
   .is-waiting .word {
@@ -147,16 +149,11 @@
     translate: 0 70px;
     scale: 0.94;
   }
-  .is-waiting .step::before {
+  .step.is-waiting::before {
     scale: 0;
   }
-  .is-waiting .step::after {
+  .step.is-waiting::after {
     scale: 1 0;
-  }
-  @media (min-width: 1024px) {
-    .is-waiting .step::after {
-      scale: 0 1;
-    }
   }
 
   @media (hover: hover) {

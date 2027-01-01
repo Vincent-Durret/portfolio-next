@@ -1,11 +1,10 @@
 import ProjectWall from "./ProjectWall";
-import Words from "./Words";
 
 const Hero = () => (
   <section>
     <div className='gutter grid items-end gap-8 pb-[clamp(28px,4vw,54px)] pt-[clamp(28px,5vw,70px)] md:grid-cols-[1.5fr_1fr]'>
       <h1 className='intro text-[clamp(36px,5vw,72px)]'>
-        <Words>{"Vincent Durret, développeur front\u2011end"}</Words>
+        Vincent Durret, développeur front&#8209;end
       </h1>
       <p className='intro-text max-w-[36ch] text-[19px]'>
         Je travaille chez Apimo, un éditeur de logiciels pour les agences
