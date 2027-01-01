@@ -9,12 +9,16 @@ import useScrollFrame from "./useScrollFrame";
 const SPEEDS = [0.25, 0.5, 0.35, 0.12, 0.45, 0.2];
 
 // Une colonne par vitesse, deux captures chacune pour qu'aucune ne soit trop courte.
-// S'il manque des projets, on reprend les premiers.
+// S'il manque des projets, on en reprend d'autres, décalés pour ne pas
+// retrouver la même capture dans deux colonnes voisines.
 const columns = SPEEDS.map((_, i) =>
-  [i, i + SPEEDS.length].map((n) => ({
-    project: projects[n % projects.length],
-    repeated: n >= projects.length,
-  }))
+  [i, i + SPEEDS.length].map((n) => {
+    const repeated = n >= projects.length;
+    return {
+      project: projects[(repeated ? n + 3 : n) % projects.length],
+      repeated,
+    };
+  })
 );
 
 const ProjectWall = () => {

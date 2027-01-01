@@ -3,10 +3,8 @@ import siesta from "../../public/images/portofolio/website/siesta.webp";
 import lanterne from "../../public/images/portofolio/website/derniere-lanterne.webp";
 import excellium from "../../public/images/portofolio/website/excellium-nutrition.webp";
 import cityweed from "../../public/images/portofolio/website/cityweed-cbd.webp";
-import impact from "../../public/images/portofolio/website/impact-cbd-shop.webp";
 import utb from "../../public/images/portofolio/website/utb-stock.webp";
 import givi from "../../public/images/portofolio/website/givi-agence-digitale.webp";
-import traveler from "../../public/images/portofolio/website/traveler.webp";
 
 // background / color : couleurs de la marque, utilisées en pleine largeur.
 // site / code : liens facultatifs, affichés seulement s'ils sont renseignés.
@@ -73,17 +71,6 @@ export const projects = [
     site: "https://cityweed-cbd.com/",
   },
   {
-    id: "impact",
-    name: "Impact CBD Shop",
-    type: "Boutique en ligne",
-    tools: "Shopify",
-    description:
-      "Un thème sur mesure, parti d'une base Shopify vierge. Espace client, suivi La Poste et tracking Google Ads.",
-    image: impact,
-    background: "#08780f",
-    color: "#ffffff",
-  },
-  {
     id: "utb",
     name: "Univers Terrasses Bois",
     type: "Application interne",
@@ -105,17 +92,5 @@ export const projects = [
     background: "#6b4f3f",
     color: "#fff3ea",
     code: "https://github.com/Vincent-Durret/givi-agence-digitale-next",
-  },
-  {
-    id: "traveler",
-    name: "Traveler",
-    type: "Jeu de plateforme",
-    tools: "Python, Pygame",
-    description:
-      "Un ami graphiste a dessiné les personnages et la carte, j'ai programmé le jeu.",
-    image: traveler,
-    background: "#9be7fb",
-    color: "#0c2f2a",
-    code: "https://github.com/Vincent-Durret/work-traveler",
   },
 ];
