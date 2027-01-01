@@ -8,8 +8,7 @@ const Hero = () => (
       </h1>
       <p className='max-w-[36ch] text-[19px]'>
         Chez Apimo, je développe en React l&apos;outil qui sert à créer les
-        sites des agences immobilières. À côté, je crée des sites, une
-        application Shopify et un jeu.
+        sites des agences immobilières. Voici une sélection de mes projets.
       </p>
     </div>
     <ProjectWall />

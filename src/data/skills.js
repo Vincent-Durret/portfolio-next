@@ -8,5 +8,5 @@ export const skills = [
     category: "E-commerce",
     items: "Shopify (boutiques et application), WooCommerce",
   },
-  { category: "Aussi", items: "Godot, Python, MySQL, Git" },
+  { category: "Aussi", items: "Symfony, MySQL, Python, Godot, Git" },
 ];
