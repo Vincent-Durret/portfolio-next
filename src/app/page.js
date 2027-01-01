@@ -11,7 +11,7 @@ const Home = () => (
     <Header />
     <main>
       <Hero />
-      <div id='projets'>
+      <div id='projets' tabIndex={-1} className='outline-none'>
         {projects.map((project) => (
           <Project key={project.id} project={project} />
         ))}
