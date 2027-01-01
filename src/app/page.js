@@ -4,6 +4,7 @@ import Project from "@/components/Project";
 import About from "@/components/About";
 import Journey from "@/components/Journey";
 import Contact from "@/components/Contact";
+import RevealOnScroll from "@/components/RevealOnScroll";
 import { projects } from "@/data/projects";
 
 const Home = () => (
@@ -20,6 +21,7 @@ const Home = () => (
       <Journey />
     </main>
     <Contact />
+    <RevealOnScroll />
   </>
 );
 

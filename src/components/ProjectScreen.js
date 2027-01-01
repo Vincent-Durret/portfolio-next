@@ -25,7 +25,7 @@ const ProjectScreen = ({ image, name }) => {
   return (
     <div
       ref={screen}
-      className='h-[56vh] overflow-hidden rounded-[10px] shadow-[0_24px_60px_rgba(0,0,0,0.27)] md:h-[min(70vh,620px)]'
+      className='enter-screen h-[56vh] overflow-hidden rounded-[10px] shadow-[0_24px_60px_rgba(0,0,0,0.27)] md:h-[min(70vh,620px)]'
     >
       <Image
         src={image}

@@ -36,12 +36,13 @@ const ProjectWall = () => {
   return (
     <div
       ref={wall}
-      className='grid h-[min(62vh,640px)] grid-cols-3 gap-[clamp(6px,1vw,16px)] overflow-hidden bg-[#e9e9e6] px-[clamp(6px,1vw,16px)] md:grid-cols-6'
+      className='wall grid h-[min(62vh,640px)] grid-cols-3 gap-[clamp(6px,1vw,16px)] overflow-hidden bg-[#e9e9e6] px-[clamp(6px,1vw,16px)] md:grid-cols-6'
     >
       {columns.map((column, i) => (
         <div
           key={i}
-          className={`h-max will-change-transform ${
+          style={{ "--i": i }}
+          className={`wall-column h-max will-change-transform ${
             i > 2 ? "hidden md:block" : ""
           }`}
         >

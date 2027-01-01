@@ -12,12 +12,12 @@ export const journey = [
   {
     date: "Mars 2024",
     title: "J'entre chez Apimo",
-    text: "Je crée des sites pour des agences immobilières.",
+    text: "Un éditeur de logiciels immobiliers. Je crée les sites de ses agences clientes.",
   },
   {
     date: "Sept. 2026",
     title: "Je passe sur le CMS",
-    text: "Son interface quitte Symfony pour React, un chantier mené en équipe.",
+    text: "Je développe l'outil qui crée ces sites. En équipe, on le passe de Symfony à React.",
   },
   {
     date: "Nov. 2026",

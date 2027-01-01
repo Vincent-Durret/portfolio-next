@@ -34,7 +34,145 @@
     padding-block: clamp(50px, 8vw, 110px);
   }
 
+  /* Le trait se retire puis se redessine au survol. */
   .link {
-    @apply underline underline-offset-4 hover:no-underline;
+    background: linear-gradient(currentColor, currentColor) 0
+      calc(50% + 0.56em) / 100% max(1px, 0.06em) no-repeat;
+  }
+
+  /* Frise : un segment de ligne et un point par étape. */
+  .step::before,
+  .step::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    background: theme("colors.ink");
+  }
+  .step::before {
+    top: 7px;
+    left: -6px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+  }
+  .step::after {
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    transform-origin: top;
+  }
+  @screen lg {
+    .step::before {
+      top: -6px;
+      left: 0;
+    }
+    .step::after {
+      bottom: auto;
+      width: 100%;
+      height: 2px;
+      transform-origin: left;
+    }
+  }
+
+  /* Masque des titres : la marge interne évite de couper les jambages. */
+  .mask {
+    display: inline-block;
+    overflow: hidden;
+    padding: 0.12em 0.06em 0.2em;
+    margin: -0.12em -0.06em -0.2em;
+    vertical-align: top;
+  }
+  .word {
+    display: inline-block;
+  }
+}
+
+/* Animations : uniquement si le visiteur n'a pas demandé à les réduire. */
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  /* Arrivée sur la page */
+  .intro .word {
+    animation: rise 1s var(--ease) calc(var(--i) * 90ms) backwards;
+  }
+  .intro-text {
+    animation: appear 0.9s var(--ease) 0.4s backwards;
+  }
+  .wall-column {
+    animation: slide-up 1.4s var(--ease) calc(0.15s + var(--i) * 80ms) backwards;
+  }
+  @keyframes rise {
+    from {
+      translate: 0 120%;
+    }
+  }
+  @keyframes appear {
+    from {
+      opacity: 0;
+      translate: 0 24px;
+    }
+  }
+  @keyframes slide-up {
+    from {
+      translate: 0 62vh;
+    }
+  }
+
+  /* Entrée des blocs au scroll, voir RevealOnScroll */
+  [data-reveal] :is(.word, .enter, .enter-screen),
+  .step::before,
+  .step::after {
+    transition:
+      translate 0.9s var(--ease),
+      scale 0.9s var(--ease),
+      opacity 0.7s ease-out;
+    transition-delay: calc(var(--i, 0) * 80ms);
+  }
+  .is-waiting :is(.word, .enter, .enter-screen),
+  .is-waiting .step::before,
+  .is-waiting .step::after {
+    transition: none;
+  }
+  .is-waiting .word {
+    translate: 0 120%;
+  }
+  .is-waiting .enter {
+    opacity: 0;
+    translate: 0 28px;
+  }
+  .is-waiting .enter-screen {
+    opacity: 0;
+    translate: 0 70px;
+    scale: 0.94;
+  }
+  .is-waiting .step::before {
+    scale: 0;
+  }
+  .is-waiting .step::after {
+    scale: 1 0;
+  }
+  @media (min-width: 1024px) {
+    .is-waiting .step::after {
+      scale: 0 1;
+    }
+  }
+
+  @media (hover: hover) {
+    .link:hover {
+      animation: underline 0.6s var(--ease);
+    }
+    .wall a {
+      transition: opacity 0.35s ease-out;
+    }
+    .wall:hover a:not(:hover) {
+      opacity: 0.45;
+    }
+  }
+  @keyframes underline {
+    from {
+      background-size: 0 max(1px, 0.06em);
+    }
   }
 }
