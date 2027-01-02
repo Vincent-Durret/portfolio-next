@@ -4,9 +4,9 @@ import lanterne from "../../public/images/portofolio/website/derniere-lanterne.w
 import excellium from "../../public/images/portofolio/website/excellium-nutrition.webp";
 import cityweed from "../../public/images/portofolio/website/cityweed-cbd.webp";
 import utb from "../../public/images/portofolio/website/utb-stock.webp";
-import givi from "../../public/images/portofolio/website/givi-agence-digitale.webp";
 
 // background / color : couleurs de la marque, utilisées en pleine largeur.
+// role : facultatif, ce que j'ai fait sur le projet.
 // site / code : liens facultatifs, affichés seulement s'ils sont renseignés.
 export const projects = [
   {
@@ -16,6 +16,7 @@ export const projects = [
     tools: "Next.js, Sanity",
     description:
       "Le site d'un cabinet de kinés et d'ostéopathes. On y découvre les soins, les lieux et l'équipe, et on peut prendre rendez-vous dès l'accueil.",
+    role: "développement du site, d'après une maquette fournie.",
     image: cpks,
     background: "#d5e8f4",
     color: "#123f63",
@@ -28,6 +29,7 @@ export const projects = [
     tools: "publiée sur l'App Store Shopify",
     description:
       "Partir en vacances sans fermer sa boutique en ligne. Le commerçant choisit ses dates, Siesta prévient les visiteurs, affiche la date d'expédition et s'arrête toute seule au retour.",
+    role: "conception et développement.",
     image: siesta,
     background: "#ffb27d",
     color: "#1b2c4d",
@@ -41,6 +43,7 @@ export const projects = [
     tools: "Godot",
     description:
       "Les lanternes du village de Komorebi s'éteignent une à une. À vous de les rallumer : trois donjons, des boss, des quêtes, et un peu de pêche pour souffler. À jouer sur ordinateur. Graphismes : Cute Fantasy, de Kenmi.",
+    role: "conception et développement.",
     image: lanterne,
     background: "#1a1826",
     color: "#ffdd75",
@@ -53,7 +56,8 @@ export const projects = [
     type: "Boutique en ligne",
     tools: "WordPress, WooCommerce",
     description:
-      "Une boutique de compléments alimentaires construite de A à Z : le design, les filtres, les points de fidélité, le suivi Mondial Relay, et même le shooting photo des produits.",
+      "Une boutique de compléments alimentaires pour sportifs, avec des filtres de recherche, des points de fidélité et le suivi Mondial Relay.",
+    role: "design, développement et photos des produits.",
     image: excellium,
     background: "#fbe9d0",
     color: "#2b1710",
@@ -64,7 +68,8 @@ export const projects = [
     type: "Boutique en ligne",
     tools: "WordPress, WooCommerce",
     description:
-      "Le client m'a laissé carte blanche sur le design. J'ai aussi photographié les produits, simplifié le paiement et mis en place le suivi des colis.",
+      "Une boutique de CBD avec espace client, paiement simplifié et suivi des colis. Le client m'a laissé carte blanche sur le design.",
+    role: "design, développement et photos des produits.",
     image: cityweed,
     background: "#14090f",
     color: "#ff8cc0",
@@ -77,21 +82,10 @@ export const projects = [
     tools: "Vue.js, Firebase",
     description:
       "Le stock d'une entreprise de terrasses en bois, suivi en temps réel. Le patron et les employés ont chacun leurs accès.",
+    role: "développement.",
     image: utb,
     background: "#f5a524",
     color: "#1d1303",
     code: "https://github.com/Vincent-Durret/UTB-Stock",
-  },
-  {
-    id: "givi",
-    name: "GIVI Agence Digitale",
-    type: "Site vitrine",
-    tools: "Next.js",
-    description:
-      "Un projet à deux : ma compagne a dessiné la maquette, je l'ai développée. C'est avec ce site que j'ai vraiment creusé Next.js.",
-    image: givi,
-    background: "#6b4f3f",
-    color: "#fff3ea",
-    code: "https://github.com/Vincent-Durret/givi-agence-digitale-next",
   },
 ];

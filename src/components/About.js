@@ -20,19 +20,11 @@ const About = () => (
         <Words>{"J'ai appris seul, puis j'en ai fait mon métier"}</Words>
       </h2>
       <div className='enter' style={{ "--i": 4 }}>
-        <p className='mb-4 max-w-[56ch]'>
-          J&apos;ai débuté avec des projets concrets : une application de stock
-          pour une entreprise de terrasses, puis des boutiques en ligne dont je
-          faisais tout, du design jusqu&apos;aux photos des produits.
-        </p>
         <p className='max-w-[56ch]'>
-          Aujourd&apos;hui, je travaille chez{" "}
-          <a href='https://www.apimo.com/' className='link'>
-            Apimo
-          </a>
-          , qui édite des logiciels pour les agences immobilières. J&apos;y
-          développe le CMS avec lequel on crée leurs sites. Son interface était
-          entièrement en Symfony : en équipe, nous l&apos;avons passée en React.
+          J&apos;ai commencé par un petit jeu en Python, puis une application de
+          stock pour une entreprise de terrasses. Ensuite, j&apos;ai créé des
+          boutiques en ligne dont je faisais tout, du design jusqu&apos;aux
+          photos des produits. Depuis mars 2024, je travaille chez Apimo.
         </p>
         <dl className='mt-8 grid grid-cols-[110px_1fr] gap-x-5 gap-y-2.5'>
           {skills.map(({ category, items }) => (

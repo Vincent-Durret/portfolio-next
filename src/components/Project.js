@@ -2,8 +2,18 @@ import ProjectScreen from "./ProjectScreen";
 import Words from "./Words";
 
 const Project = ({ project }) => {
-  const { id, name, type, tools, description, image, site, siteLabel, code } =
-    project;
+  const {
+    id,
+    name,
+    type,
+    tools,
+    role,
+    description,
+    image,
+    site,
+    siteLabel,
+    code,
+  } = project;
 
   return (
     <article
@@ -21,6 +31,11 @@ const Project = ({ project }) => {
             <strong>{type}</strong>, {tools}
           </p>
           <p className='mb-3 max-w-[42ch]'>{description}</p>
+          {role && (
+            <p className='mb-3 max-w-[42ch]'>
+              <strong>Mon rôle :</strong> {role}
+            </p>
+          )}
           {site && (
             <a href={site} className='link inline-block py-2'>
               {siteLabel || "Visiter le site"}

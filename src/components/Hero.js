@@ -8,9 +8,9 @@ const Hero = () => (
       </h1>
       <p className='intro-text max-w-[36ch] text-[19px]'>
         Je travaille chez Apimo, un éditeur de logiciels pour les agences
-        immobilières. J&apos;y développe en React le CMS qui sert à créer leurs
-        sites. Ici, vous trouverez aussi des boutiques, une application Shopify
-        et un jeu d&apos;aventure.
+        immobilières. Je développe en React l&apos;outil qui sert à créer leurs
+        sites. Plus bas, vous trouverez aussi des boutiques en ligne, une
+        application Shopify et un jeu d&apos;aventure.
       </p>
     </div>
     <ProjectWall />
