@@ -1,0 +1,4 @@
+# Scripts d'installation inutiles ici : pnpm ne les exécute pas.
+allowBuilds:
+  "@vercel/speed-insights": false
+  unrs-resolver: false

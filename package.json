@@ -2,9 +2,13 @@
   "name": "portofolio-next",
   "version": "0.1.0",
   "private": true,
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "dev": "next dev",
-    "host": "yarn next dev -H 192.168.1.42",
+    "host": "next dev -H 192.168.1.42",
     "build": "next build",
     "export": "next build && next export",
     "start": "next start",
